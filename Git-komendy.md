@@ -5,5 +5,4 @@ git fetch -> może nie jest potrzebne
 
 git checkout nazwa_brancha 
 
-np. Ściągniecie zdalnego brancha "remotes/origin/feature/first_stage_prototype" -> 
-checkout feature/first_stage_prototype -> działa automagicznie
+np. Ściągniecie zdalnego brancha "remotes/origin/feature/first_stage_prototype" -> checkout feature/first_stage_prototype -> działa automagicznie
