@@ -1,7 +1,7 @@
 ### Ściąganie zdalnego brancha:
 [opcjonalnie] git branch -a   -> wyświetlenie wszystkich (w tym zdalnych) branchy
 
-git fetch
+git fetch -> może nie jest potrzebne
 
 git checkout nazwa_brancha 
 
