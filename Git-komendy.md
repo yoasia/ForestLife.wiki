@@ -1,4 +1,4 @@
-### # Ściąganie zdalnego brancha:
+### Ściąganie zdalnego brancha:
 [opcjonalnie] git branch -a   -> wyświetlenie wszystkich (w tym zdalnych) branchy
 git fetch
 git checkout nazwa_brancha 
